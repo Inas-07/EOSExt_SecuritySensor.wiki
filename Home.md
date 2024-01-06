@@ -15,6 +15,34 @@
             "z": 0
           },
           "Radius": 5.0 // radius of this sensor; the sensor's visual will be resized accordingly
+
+          // 2 types of sensors are implemented:
+          // -> "BASIC": vanilla sensor
+          // -> "MOVABLE": moving sensor (like a T-scan)
+          // default value: "BASIC"
+          "SensorType": "BASIC", 
+        
+          // Movement speed multiplier to the movable sensor,
+          // would be applied if set to a positive value.
+          "MovingSpeedMulti": -1.0,
+
+          // This field is only used when SensorType == "MOVABLE"
+          // Configure the traveling path of the moving sensor (or T-sensor, if you are more used to 'T-scan').
+          // The "Position" field above is used as the first point (or in other words, starting point) 
+          // of the movable sensor. 
+          // After traveling through all the positions, the sensor would either instantly TP back to the starting point,
+          // or travel back to the starting point in a straight line.
+          // You are ought to make "Position" and "MovingPosition" constitute a close path.
+          "MovingPosition": [
+            {
+              "x": -6.6715,
+              "y": -4.9249,
+              "z": 64.0852  
+            },
+            { // and more positions .... 
+
+            }
+          ]
         }
       ],
 
