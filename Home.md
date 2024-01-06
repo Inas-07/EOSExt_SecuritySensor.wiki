@@ -22,6 +22,7 @@
           // default value: "BASIC"
           "SensorType": "BASIC", 
         
+          // This field is only used when SensorType == "MOVABLE"
           // Movement speed multiplier to the movable sensor,
           // would be applied if set to a positive value.
           "MovingSpeedMulti": -1.0,
