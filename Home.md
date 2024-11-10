@@ -15,6 +15,20 @@
             "z": 0
           },
           "Radius": 5.0 // radius of this sensor; the sensor's visual will be resized accordingly
+          "Color": {
+            "r": 0.9339623,
+	    "g": 0.1055641,
+	    "b": 0,
+	    "a": 0.2627451
+          },
+
+          "Text": "S:_EC/uR_ITY S:/Ca_N", // Display text. Supports partial data guid (string persistent id).
+          "TextColor": {
+            "r": 0.8862745,
+	    "g": 0.9019607,
+	    "b": 0.8980392,
+	    "a": 0.7098039
+          },
 
           // 2 types of sensors are implemented:
           // -> "BASIC": vanilla sensor
